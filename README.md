@@ -1,0 +1,2 @@
+# Profit-Maximization-in-Tea-Production-Using-Linear-Programming
+Maximize profit margins of a Sri Lankan tea plantation company (Sheen Estate - Elpitiya Plantations) Formulated two linear programming models to optimize tea production, grading, and blending decisions under constraints such as demand, production capacity, storage, and processing time. and we got 14.63% Growth Rate with Waste Management As wel
